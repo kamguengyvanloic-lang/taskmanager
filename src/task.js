@@ -4,5 +4,5 @@ function addTask(task ) {
 }
 addTask("learn Git");
 function deleteTask(task){
-    console.log("Task deleted:",task);
+    console.log("Task successfully added:",task);
 }
